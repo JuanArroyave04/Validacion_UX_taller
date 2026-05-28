@@ -1,0 +1,15 @@
+ID,Caso de prueba,Datos usados,Resultado esperado,Resultado obtenido,Paso,Evidencia
+P01,Formulario vacio,Sin datos,Mostrar errores en campos obligatorios,Mostro errores en todos los campos requeridos,Si,Captura del formulario con errores
+P02,Nombre invalido,Ana 123,Rechazar numeros en el nombre,Mostro mensaje indicando que el nombre no debe contener numeros,Si,Captura del campo nombre
+P03,Documento invalido,12A,Rechazar letras,Mostro mensaje indicando que el documento solo debe contener numeros,Si,Captura del campo documento
+P04,Documento incoherente,111111,Rechazar digitos repetidos,Mostro mensaje indicando que el documento no puede tener el mismo digito repetido,Si,Captura del campo documento
+P05,Edad invalida,10,Rechazar edad menor a 13,Mostro mensaje de edad minima permitida,Si,Captura del campo edad
+P06,Celular invalido,300abc,Rechazar letras,Mostro mensaje indicando que el celular solo debe contener numeros,Si,Captura del campo celular
+P07,Celular no colombiano,2001234567,Rechazar celular que no inicia por 3,Mostro mensaje indicando que debe iniciar por 3,Si,Captura del campo celular
+P08,Correo invalido,correo.com,Rechazar formato invalido,Mostro mensaje de formato de correo esperado,Si,Captura del campo correo
+P09,Municipio invalido,Medellin@@,Rechazar simbolos,Mostro mensaje indicando que no debe contener simbolos extranos,Si,Captura del campo municipio
+P10,Registro valido,Datos completos validos,Guardar en tabla,Guardo registro y actualizo estadisticas,Si,Captura de tabla
+P11,Registro duplicado,Mismo documento/correo/celular,Rechazar duplicado,Mostro error de duplicado,Si,Captura del error
+P12,Cupo maximo,Superar capacidad de taller,Bloquear sobreinscripcion,Mostro error de cupo maximo,Si,Captura del error de cupos
+P13,Exportar sin registros,Clic en exportar sin registros,Mostrar aviso,Mostro mensaje indicando que no hay registros para exportar,Si,Captura del aviso
+P14,Exportar con registros,Clic en exportar JSON/CSV,Descargar archivo,Genero descarga del archivo,Si,Captura de descarga

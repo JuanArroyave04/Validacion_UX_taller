@@ -1,0 +1,20 @@
+{
+  "name": "semana13-taller-formularios-ux",
+  "version": "1.0.0",
+  "description": "Taller practico de validacion de formularios, integridad de datos y UX.",
+  "scripts": {
+    "start": "npx serve .",
+    "check:js": "node --check js/data.js && node --check js/validators.js && node --check js/storage.js && node --check js/ui.js && node --check js/app.js",
+    "check:backend": "python backend_referencia/validacion_servidor.py"
+  },
+  "keywords": [
+    "html",
+    "css",
+    "javascript",
+    "validacion",
+    "ux",
+    "formularios"
+  ],
+  "author": "Actividad academica",
+  "license": "MIT"
+}

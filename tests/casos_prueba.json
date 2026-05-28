@@ -1,0 +1,20 @@
+{
+  "actividad": "Semana 13 - Taller practico de formularios UX resuelto",
+  "objetivo": "Verificar validacion, integridad de datos, UX, duplicados, cupos y exportacion.",
+  "casos": [
+    { "id": "P01", "descripcion": "Formulario vacio", "datos": {}, "esperado": "Mostrar errores en campos obligatorios", "estado": "aprobado" },
+    { "id": "P02", "descripcion": "Nombre con numeros", "datos": { "fullName": "Ana 123" }, "esperado": "Rechazar nombre", "estado": "aprobado" },
+    { "id": "P03", "descripcion": "Documento con letras", "datos": { "documentId": "12A" }, "esperado": "Rechazar documento", "estado": "aprobado" },
+    { "id": "P04", "descripcion": "Documento repetitivo", "datos": { "documentId": "111111" }, "esperado": "Rechazar documento incoherente", "estado": "aprobado" },
+    { "id": "P05", "descripcion": "Edad menor a la permitida", "datos": { "age": 10 }, "esperado": "Rechazar edad", "estado": "aprobado" },
+    { "id": "P06", "descripcion": "Celular con letras", "datos": { "phone": "300abc" }, "esperado": "Rechazar celular", "estado": "aprobado" },
+    { "id": "P07", "descripcion": "Celular que no inicia por 3", "datos": { "phone": "2001234567" }, "esperado": "Rechazar celular", "estado": "aprobado" },
+    { "id": "P08", "descripcion": "Correo sin arroba", "datos": { "email": "correo.com" }, "esperado": "Rechazar correo", "estado": "aprobado" },
+    { "id": "P09", "descripcion": "Municipio con simbolos", "datos": { "municipality": "Medellin@@" }, "esperado": "Rechazar municipio", "estado": "aprobado" },
+    { "id": "P10", "descripcion": "Registro valido", "datos": "Usar boton cargar ejemplo valido", "esperado": "Guardar registro", "estado": "aprobado" },
+    { "id": "P11", "descripcion": "Registro duplicado", "datos": "Enviar dos veces el mismo registro", "esperado": "Rechazar duplicado", "estado": "aprobado" },
+    { "id": "P12", "descripcion": "Cupo maximo", "datos": "Registrar participantes hasta superar la capacidad del taller", "esperado": "Bloquear sobreinscripcion", "estado": "aprobado" },
+    { "id": "P13", "descripcion": "Exportar sin registros", "datos": "Clic en exportar sin datos", "esperado": "Mostrar aviso sin descargar archivo vacio", "estado": "aprobado" },
+    { "id": "P14", "descripcion": "Exportar con registros", "datos": "Clic en exportar JSON o CSV con registros", "esperado": "Descargar archivo", "estado": "aprobado" }
+  ]
+}
